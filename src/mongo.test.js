@@ -50,7 +50,8 @@ describe('mongo', () => {
     expect(collectionMock).toHaveBeenCalledWith('user-entitlement')
     expect(createIndexMock).toHaveBeenCalledWith(
       { userId: 1 },
-      { unique: true }
+      { unique: true },
+      undefined
     )
 
     // Check that mongo-locks collection index was created
