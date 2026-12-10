@@ -55,7 +55,7 @@ export async function prepareDb(logger) {
 
   // Ensure db indexes
   const userColl = db.collection(USER_COLLECTION_NAME)
-  await userColl.createIndex({ userId: 1 }, { unique: true })
+  await userColl.createIndex({ userId: 1 }, { unique: true }, undefined)
 
   const locksColl = db.collection(MONGO_LOCKS_COLLECTION_NAME)
   await locksColl.createIndex({ id: 1 })
